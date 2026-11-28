@@ -25,6 +25,7 @@ In-development chassis iterations include a physically-accurate thermodynamic si
 <video width="640" height="360" controls preload="metadata">
   <source src="2026-08-23 15-36-13 (1).mp4" type="video/mp4">
 </video>
+In-development tire model demonstration. Information on heat flux and wearing comes from a variety of studies. If you're interested in a simple explanation, check this out: https://www.tandfonline.com/doi/full/10.1080/00423114.2024.2342534
 
 ![Alt text describing the image](ee.png)
 Rubber buildup.
