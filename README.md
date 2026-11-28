@@ -3,8 +3,10 @@
 Hi, I am a programmer and UI designer from Canada.
 
 I have contributed to over 5 million visits on the Roblox platform, and counting. I specialize in vehicle physics, and front-end development, but can work in a variety of other fields.
+
 I have been working in Roblox Studio for 10+ years, and programming in Luau for over 7 years. Outside of Luau, I am proficient in Python, C++, and Java (in that order, roughly), alongside possessing minor knowledge of C#.
 
 I primarily use Visual Studio Code with file-syncing done via Rojo.
 
 In real life, I am a senior highschool student, and do additional programming for a globally ranked top 100 FRC robotics team.
+
