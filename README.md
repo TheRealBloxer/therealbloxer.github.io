@@ -26,6 +26,12 @@ In-development chassis iterations include a physically-accurate thermodynamic si
   <source src="2026-08-23 15-36-13 (1).mp4" type="video/mp4">
 </video>
 
+![Alt text describing the image](ee.png)
+Rubber buildup.
+
+![Alt text describing the image](HQ1cOVNWUAAeIzn (1).jpg)
+Visualization of track temperatures on and off the racing line.
+
 <video width="640" height="360" controls preload="metadata">
   <source src="2042f26a0fae1858aab4007edcdf60ac.mp4" type="video/mp4">
 </video>
