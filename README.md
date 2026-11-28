@@ -14,7 +14,14 @@ In real life, I am a senior highschool student, and do additional programming fo
 
 ## NRChassis
 
-The NRChassis is a solo semi-open source project and NASCAR vehicle simulator. In-development chassis iterations include a physically-accurate thermodynamic simulation of each tire, track thermal and rubber buildup, and advanced engine modelling.
+The NRChassis is a solo semi-open source project and NASCAR vehicle simulator, featuring tire wearing and thermals, advanced aerodynamic modelling, custom suspension simulation, and more. 
+
+The chassis features the most advanced network optimization out of any server-authoritative vehicle project on Roblox, being capable of supporting up to 15 drivers with good connection.
+
+The NRChassis is currently on version 0.6 of Alpha. 
+
+In-development chassis iterations include a physically-accurate thermodynamic simulation of each tire, track thermal and rubber buildup, and advanced engine modelling.
+
 <video width="640" height="360" controls preload="metadata">
   <source src="2026-08-23 15-36-13 (1).mp4" type="video/mp4">
 </video>
