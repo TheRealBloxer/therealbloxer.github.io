@@ -11,3 +11,7 @@ I primarily use Visual Studio Code with file-syncing done via Rojo.
 In real life, I am a senior highschool student, and do additional programming for a globally ranked top 100 FRC robotics team.
 
 ![Alt text describing the image](2042f26a0fae1858aab4007edcdf60ac.mp4)
+
+<video width="640" height="360" controls preload="metadata">
+  <source src="2042f26a0fae1858aab4007edcdf60ac.mp4" type="video/mp4">
+</video>
