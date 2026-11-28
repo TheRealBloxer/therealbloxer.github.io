@@ -20,18 +20,20 @@ The chassis features the most advanced network optimization out of any server-au
 
 The NRChassis is currently on version 0.6 of Alpha. 
 
-In-development chassis iterations include a physically-accurate thermodynamic simulation of each tire, track thermal and rubber buildup, and advanced engine modelling.
+In-development chassis iterations (Up to version 0.7) include a thermodynamic simulation of each tire, track thermal and rubber buildup, and advanced engine modelling.
 
 <video width="640" height="360" controls preload="metadata">
   <source src="2026-08-23 15-36-13 (1).mp4" type="video/mp4">
 </video>
-In-development tire model demonstration. Information on heat flux and wearing comes from a variety of studies. If you're interested in a simple explanation, check this out: https://www.tandfonline.com/doi/full/10.1080/00423114.2024.2342534
+In-development tire model demonstration. The exact math for determining heat flux and wearing comes from a variety of studies. If you're interested in a "simple" study for general information, check this out: https://www.tandfonline.com/doi/full/10.1080/00423114.2024.2342534
 
 ![Alt text describing the image](ee.png)
-Rubber buildup.
+Rubber buildup. In the simulator, all rubber buildup is determined via the tread loss in kilograms from each player's vehicle.
 
 ![Alt text describing the image](HQ1cOVNWUAAeIzn (1).jpg)
 Visualization of track temperatures on and off the racing line.
+
+## Past Commissions
 
 <video width="640" height="360" controls preload="metadata">
   <source src="2042f26a0fae1858aab4007edcdf60ac.mp4" type="video/mp4">
