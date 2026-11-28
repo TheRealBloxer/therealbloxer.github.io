@@ -1,3 +1,2 @@
 # therealbloxer.github.io
-
-hi guys
+# scripter
