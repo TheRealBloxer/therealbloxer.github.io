@@ -12,6 +12,14 @@ In real life, I am a senior highschool student, and do additional programming fo
 
 ![Alt text describing the image](2042f26a0fae1858aab4007edcdf60ac.mp4)
 
+## NRChassis
+
+The NRChassis is a solo semi-open source project and NASCAR vehicle simulator. In-development chassis iterations include a physically-accurate thermodynamic simulation of each tire, track thermal and rubber buildup, and advanced engine modelling.
+<video width="640" height="360" controls preload="metadata">
+  <source src="2026-08-23 15-36-13 (1).mp4" type="video/mp4">
+</video>
+
 <video width="640" height="360" controls preload="metadata">
   <source src="2042f26a0fae1858aab4007edcdf60ac.mp4" type="video/mp4">
 </video>
+Trading system for Nascar Game.
