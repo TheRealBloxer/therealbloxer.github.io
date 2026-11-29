@@ -12,7 +12,7 @@ In real life, I am a senior high school student, and do additional programming f
 
 ## NRChassis
 
-The [**NRChassis**](https://www.roblox.com/games/89253200342318/NRChassis) is a solo semi-open source project and NASCAR vehicle simulator, featuring tire wear and thermals, advanced aerodynamic modelling, custom suspension simulation, and more. Across two games, it has accumulated over 100k visits and currently averages 300 daily active players.
+The [NRChassis](https://www.roblox.com/games/89253200342318/NRChassis) is a solo semi-open source project and NASCAR vehicle simulator, featuring tire wear and thermals, advanced aerodynamic modelling, custom suspension simulation, and more. Across two games, it has accumulated over 100k visits and currently averages 300 daily active players.
 
 The chassis features highly advanced server code and networking optimization, being capable of supporting up to 15 drivers with good connection.
 
