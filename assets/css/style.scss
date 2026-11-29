@@ -1,0 +1,70 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+body {
+  background-color: #0d1117;
+  color: #c9d1d9;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #f0f6fc;
+}
+
+a {
+  color: #58a6ff;
+}
+
+a:hover, a:focus {
+  color: #79c0ff;
+}
+
+a small {
+  color: #8b949e;
+}
+
+blockquote {
+  border-left: 3px solid #30363d;
+  color: #8b949e;
+}
+
+code, pre {
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  color: #e6edf3;
+}
+
+th, td {
+  border-bottom: 1px solid #30363d;
+}
+
+th {
+  color: #f0f6fc;
+}
+
+hr {
+  background: #30363d;
+}
+
+strong {
+  color: #f0f6fc;
+}
+
+header ul {
+  background: #161b22;
+  border: 1px solid #30363d;
+}
+
+header li {
+  border-right: 1px solid #30363d;
+}
+
+header ul a {
+  color: #c9d1d9;
+}
+
+header ul a:hover, header ul a:focus {
+  color: #f0f6fc;
+  background-color: #21262d;
+}
