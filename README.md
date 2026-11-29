@@ -26,7 +26,7 @@ In-development chassis iterations (Up to version 0.7) include a 60hz thermodynam
 In-development tire model demonstration. The exact math for determining heat flux and tire wear comes from a variety of studies. For background on the underlying math, [see this study](https://www.tandfonline.com/doi/full/10.1080/00423114.2024.2342534)
 
 ![Rubber buildup.](ee.png)
-In the simulator, all rubber buildup is determined via the tread loss in kilograms from each player's vehicle.
+Rubber buildup. In the simulator, all rubber buildup is determined via the tread loss in kilograms from each player's vehicle.
 
 ![Track temperature visualization](HQ1cOVNWUAAeIzn (1).jpg)
 Visualization of track temperatures on and off the racing line. The colour green is 300K, or roughly 27°C.
@@ -42,3 +42,17 @@ Trading system for Nascar Game.
   <source src="shop.mp4" type="video/mp4">
 </video>
 Shop/inventory system test, utilizing single-script architecture & a custom datastore manager.
+
+## Pricing
+
+Prices vary widely according to the task. For scripts, expect prices from as low as ~2k Robux all the way to 25k+ Robux for large systems. For UI designs, prices start at 1k Robux, but please consult me per task.
+
+I do not take percentages as payment. An upfront fee of at least 10% of the final cost is required. 
+
+Additionally, please ensure you cover all taxes involved. (the best way to avoid this is through paying via groups/communities!)
+
+## Referral(s)
+
+## Contact
+* **Roblox:** [@mmm_jii](https://www.roblox.com/)
+* **Discord:** *(@mmm_jji)* on Discord
