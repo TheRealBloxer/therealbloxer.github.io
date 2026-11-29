@@ -55,5 +55,5 @@ Additionally, please ensure you cover all taxes involved. (the best way to avoid
 ![Rubber buildup.](assdq.PNG)
 
 ## Contact
-* **Roblox:** [@mmm_jii]([https://www.roblox.com/](https://www.roblox.com/users/9881394215/profile))
+* **Roblox:** [@mmm_jii](https://www.roblox.com/users/9881394215/profile)
 * **Discord:** *@mmm_jji* on Discord
