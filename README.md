@@ -33,9 +33,14 @@ Rubber buildup. In the simulator, all rubber buildup is determined via the tread
 ![Alt text describing the image](HQ1cOVNWUAAeIzn (1).jpg)
 Visualization of track temperatures on and off the racing line.
 
-## Past Commissions
+## Past Commissions/Side Projects
 
 <video width="640" height="360" controls preload="metadata">
   <source src="2042f26a0fae1858aab4007edcdf60ac.mp4" type="video/mp4">
 </video>
 Trading system for Nascar Game.
+
+<video width="640" height="360" controls preload="metadata">
+  <source src="shop.mp4" type="video/mp4">
+</video>
+Shop/inventory system test, utilizing single-script architecture & a custom datastore manager.
