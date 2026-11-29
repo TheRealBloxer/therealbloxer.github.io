@@ -52,6 +52,7 @@ I do not take percentages as payment. An upfront fee of at least 10% of the fina
 Additionally, please ensure you cover all taxes involved. (the best way to avoid this is through paying via groups/communities!)
 
 ## Referral(s)
+![Rubber buildup.](assdq.PNG)
 
 ## Contact
 * **Roblox:** [@mmm_jii](https://www.roblox.com/)
