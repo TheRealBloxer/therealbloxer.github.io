@@ -12,7 +12,7 @@ In real life, I am a senior high school student, and do additional programming f
 
 ## NRChassis
 
-The NRChassis is a solo semi-open source project and NASCAR vehicle simulator, featuring tire wear and thermals, advanced aerodynamic modelling, custom suspension simulation, and more. Across two games, it has accumulated over 100k visits and currently averages 300 daily active players.
+The **NRChassis** is a solo semi-open source project and NASCAR vehicle simulator, featuring tire wear and thermals, advanced aerodynamic modelling, custom suspension simulation, and more. Across two games, it has accumulated over 100k visits and currently averages 300 daily active players.
 
 The chassis features highly advanced server code and networking optimization, being capable of supporting up to 15 drivers with good connection.
 
@@ -23,13 +23,13 @@ In-development chassis iterations (Up to version 0.7) include a 60hz thermodynam
 <video width="640" height="360" controls preload="metadata">
   <source src="2026-08-23 15-36-13 (1).mp4" type="video/mp4">
 </video>
-In-development tire model demonstration. The exact math for determining heat flux and tire wear comes from a variety of studies. If you're interested in a "simple" study for general information, check this out: https://www.tandfonline.com/doi/full/10.1080/00423114.2024.2342534
+In-development tire model demonstration. The exact math for determining heat flux and tire wear comes from a variety of studies. For background on the underlying math, [see this study](https://www.tandfonline.com/doi/full/10.1080/00423114.2024.2342534)
 
-![Alt text describing the image](ee.png)
-Rubber buildup. In the simulator, all rubber buildup is determined via the tread loss in kilograms from each player's vehicle.
+![Rubber buildup.](ee.png)
+In the simulator, all rubber buildup is determined via the tread loss in kilograms from each player's vehicle.
 
-![Alt text describing the image](HQ1cOVNWUAAeIzn (1).jpg)
-Visualization of track temperatures on and off the racing line.
+![Track temperature visualization](HQ1cOVNWUAAeIzn (1).jpg)
+Visualization of track temperatures on and off the racing line. The colour green is 300K, or roughly 27°C.
 
 ## Past Commissions/Side Projects
 
