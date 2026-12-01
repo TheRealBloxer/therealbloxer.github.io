@@ -57,4 +57,5 @@ Additionally, please ensure you cover all taxes involved. (the best way to avoid
 ## Contact
 * **Roblox:** [@mmm_jii](https://www.roblox.com/users/9881394215/profile)
 * **Discord:** *@mmm_jji* on Discord
+* **Youtube:** [@mmmmmbx](https://www.youtube.com/watch?v=PN7x3of4YLY&t=292s)
 * **X/Twitter:** [@mmm9960x](https://x.com/mmm9960x)
