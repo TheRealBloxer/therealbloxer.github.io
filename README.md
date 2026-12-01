@@ -23,7 +23,7 @@ In-development chassis iterations (Up to version 0.7) include a 60hz thermodynam
 <video width="640" height="360" controls preload="metadata">
   <source src="2026-08-23 15-36-13 (1).mp4" type="video/mp4">
 </video>
-In-development tire model demonstration. Tire wear and thermals are split between the inner, middle, and outer splits of the tire. A full thermodynamic system is simulated to calculate heat flux. The exact math for determining heat flux and tire wear comes from a variety of studies. For background on the underlying math, [see this study](https://www.tandfonline.com/doi/full/10.1080/00423114.2024.2342534)
+In-development tire model demonstration. Tire wear and thermals are split between the inner, middle, and outer splits of the tire. A full thermodynamic system is simulated to calculate heat flux. The exact math for determining heat flux and tire wear comes from a variety of research papers. For background on the underlying math, [see this study](https://www.tandfonline.com/doi/full/10.1080/00423114.2024.2342534)
 
 ![Rubber buildup.](ee.png)
 Rubber buildup. In the simulator, all rubber buildup is determined via the tread loss in kilograms from each player's vehicle. Rubbering provides small amounts of traction, up to a saturation point, in which the corresponding groove loses traction and effectiveness.
