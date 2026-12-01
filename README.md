@@ -29,7 +29,7 @@ In-development tire model demonstration. Tire wear and thermals are split betwee
 Rubber buildup. In the simulator, all rubber buildup is determined via the tread loss in kilograms from each player's vehicle. Rubbering provides small amounts of traction, up to a saturation point, in which the corresponding groove loses traction and effectiveness.
 
 ![Track temperature visualization](HQ1cOVNWUAAeIzn (1).jpg)
-Visualization of track temperatures on and off the racing line. The colour green is 300K, or roughly 27°C. Track temperatures are taken into consideration in the form of conduction when simulation tire thermodynamics.
+Visualization of track temperatures on and off the racing line. The colour green is 300K, or roughly 27°C. Track temperatures are taken into consideration in the form of conduction when simulating tire thermodynamics.
 
 ## Past Commissions/Side Projects
 
